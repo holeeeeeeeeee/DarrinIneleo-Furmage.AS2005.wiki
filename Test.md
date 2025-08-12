@@ -1,5 +1,5 @@
 
-<img width="1678" height="877" alt="Test 1" src="https://github.com/user-attachments/assets/ad75fa60-4eea-45cb-8f26-22bded0daf56" />
+<img width="1678" height="700" alt="Test 1" src="https://github.com/user-attachments/assets/ad75fa60-4eea-45cb-8f26-22bded0daf56" />
 
 Using spline I made my first test of a rabbit holding a bloody baseball bat. 
 
