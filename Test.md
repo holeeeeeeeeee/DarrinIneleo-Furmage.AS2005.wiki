@@ -7,7 +7,7 @@ Until this point I had no clue what I would be making or what it would represent
 
 I then added text but realized how bland it looked, it wasn't eye-catching enough.
 
-![Untitled@1-1001x1002 (4)](https://github.com/user-attachments/assets/9881337c-0694-4e4c-bc3a-b3deb1ed0750)
+![Untitled@1-500x498 (4)](https://github.com/user-attachments/assets/9881337c-0694-4e4c-bc3a-b3deb1ed0750)
 
 Needed
 - further research into different fonts
