@@ -12,3 +12,6 @@ As nathan sujested I filled the negetive space with Smoke particles to match the
 
 
 
+
+<img width="500" height="490" alt="test1" src="https://github.com/user-attachments/assets/dec37876-dbdb-490b-a1de-b25d26c3f2bd" />
+
