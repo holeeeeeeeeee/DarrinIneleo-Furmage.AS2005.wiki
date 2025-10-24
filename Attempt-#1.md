@@ -7,6 +7,8 @@ I picked this character because he is recognizable and bright making the charact
 ## New wallpaper
 I've changed the color of the background to a lime green to make it more eye-catching. 
 
+<img width="1920" height="920" alt="I EXPLODED HIM" src="https://github.com/user-attachments/assets/e2d0623c-46a5-45d8-9676-7dcad8b072a0" />
+
 ## New message
 I have changed the message to represent drinking (I sadly didn't get a screenshot of this)
 
